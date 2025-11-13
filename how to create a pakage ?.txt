@@ -1,0 +1,32 @@
+how to create a pakage ?
+
+
+
+
+
+package com.asme.NameOfPackege ; //the first line of the file 
+public class NameOfClass{
+	{/*....*/}
+}
+
+
+
+Why we use Packages ? 
+-Organisation of the code & namespaces.
+-.....
+
+
+src/
+	|___ com /
+		|______acme/
+			|_________app/
+				|___________Main.java //packge com.acme.app;
+
+
+
+
+
+Comilatin & execution
+
+javac -d out src/com/asme/app/Main.java
+java -cp out com/asme/app/Main

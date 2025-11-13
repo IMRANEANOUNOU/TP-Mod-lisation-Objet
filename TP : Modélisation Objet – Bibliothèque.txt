@@ -1,0 +1,35 @@
+TP : Modélisation Objet – Bibliothèque
+1. Contexte du TP
+On souhaite modéliser une petite bibliothèque municipale. Le système doit permettre de gérer des livres (Book), des adhérents (Member), des emprunts (Loan) et une bibliothèque (Library). L’objectif du TP est de travailler la modélisation objet, les objets-valeur immuables, l’encapsulation des collections, la validation d’invariants et l’utilisation de records et enum en Java.
+
+
+2. Objets-valeur immuables
+Créer deux objets-valeur immuables : Isbn et Email. Ils doivent encapsuler leur validation, être immuables et redéfinir equals/hashCode/toString.
+
+
+3. Classe Book
+Attributs : isbn (Isbn), title, author, publicationYear. isbn est obligatoire et l’ensemble doit être validé dans le constructeur. equals/hashCode/toString à implémenter.
+
+
+4. Classe Member
+Attributs : id, fullName, email (Email), registrationDate. Tous les champs doivent être validés dans le constructeur. Implanter equals/hashCode/toString.
+
+
+5. Enum LoanStatus
+Trois valeurs : ONGOING, RETURNED, LATE. Ajouter un comportement (méthode canTransitionTo et isActive).
+
+
+6. Classe Loan
+Représente un emprunt : book, member, loanDate, dueDate, status. Valider les dates, définir la logique de retard, transitions de statut.
+
+
+7. Classe Library et encapsulation
+Encapsuler les collections de livres, membres et emprunts. Fournir des méthodes addBook, registerMember, loanBook, getCurrentLoans, etc., en renvoyant des vues non modifiables.
+
+
+8. Tests toString / equals / hashCode
+Tester les objets-valeur, Book, Member, Loan. Vérifier égalité, hashCode cohérent, contenu minimal de toString.
+
+
+9. Aller plus loin
+Introduire les records pour Isbn et Email. Compléter LoanStatus avec comportements supplémentaires. Ajouter tests complets.
