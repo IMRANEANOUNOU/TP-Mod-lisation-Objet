@@ -23,12 +23,10 @@ public final class Email {
 	}
 
 	@Override
-	public boolean equals(Email email){
-		if(this.email.equals(email)){
-			return true;
-		}else{
-			return false;
-		}
+	public boolean equals(Object obj){
+		if(obj == null || !(obj instanceof Email)) return false;
+		Email other = (Email) obj;
+		return this.email.equals(other.email);
 	}
 	
 	@Override

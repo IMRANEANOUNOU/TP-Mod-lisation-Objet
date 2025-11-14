@@ -1,9 +1,9 @@
 import java.util.Objects;
-public class Book {
+public  class Book {
 	private final Isbn isbn;
-	private final String title;
-	private final String author;
-	private final int publicationYear;
+	private  String title;
+	private  String author;
+	private  int publicationYear;
 
 
 	public Book(Isbn isbn, String title, String author, int publicationYear) {
@@ -30,7 +30,7 @@ public class Book {
 	@Override
 	public boolean equals(Object obj){
 		if(this==obj)return true;
-
+		if(obj == null || !(obj instanceof Book)) return false;
 		Book book = (Book) obj;
 		return isbn.equals(book.isbn) && 
 		title.equals(book.title) && 
@@ -40,12 +40,12 @@ public class Book {
 
 	@Override
 	public String toString(){
-		return "Isbn -> " + isbn.isbn + "\ntitle -> "+ title + "\nauthor -> " + author + "\nPublicationYear -> " + publicationYear; 
+		return "Isbn -> " + isbn.toString() + "\ntitle -> "+ title + "\nauthor -> " + author + "\nPublicationYear -> " + publicationYear; 
 	}
 
 	@Override
 	public int hashCode(){
-		return Objects.hashCode(isbn,title,author,publicationYear);
+		return Objects.hash(isbn,title,author,publicationYear);
 	}
 
 

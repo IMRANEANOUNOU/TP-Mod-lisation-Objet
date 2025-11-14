@@ -24,7 +24,7 @@ Représente un emprunt : book, member, loanDate, dueDate, status. Valider les da
 
 
 7. Classe Library et encapsulation
-Encapsuler les collections de livres, membres et emprunts. Fournir des méthodes addBook, registerMember, loanBook, getCurrentLoans, etc., en renvoyant des vues non modifiables.
+Encapsuler les collections de livres, membres et emprunts. Fournir des méthodes addBook, registerMember, loanBook, getCurrentLoans , etc., en renvoyant des vues non modifiables.
 
 
 8. Tests toString / equals / hashCode

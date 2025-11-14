@@ -23,7 +23,9 @@ public final class Isbn {//identifiant d'un livre(isbn)
 		return isbn;
 	}
 
+	@Override
 	public boolean equals(Object obj){
+		if(obj == null || !(obj instanceof Isbn)) return false;
 		Isbn NewIsbn = (Isbn) obj;
 		return isbn.equals(NewIsbn.isbn);
 	}
